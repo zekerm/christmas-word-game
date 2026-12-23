@@ -437,7 +437,7 @@ const norm = s => String(s || '').toUpperCase().replace(/[^A-Z]/g, '');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const KEY = 'kenna-xmas-v3';
+const KEY = 'kenna-xmas-v4';
 const warnings = [];
 const rootStyle = document.documentElement.style;
 $('#rayset').innerHTML = Array.from({ length: 16 }, (_, i) => `<path d="M0 0 L -7 -100 L 7 -100 Z" transform="rotate(${i * 22.5})"/>`).join('');
