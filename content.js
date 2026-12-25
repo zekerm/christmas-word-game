@@ -82,7 +82,7 @@ window.CONTENT = {
     button: "Redeem Your Year of Audible",
     // Shown above Bibi on the final screen.
     note: "Merry Christmas, Kenna. Thanks for being my favorite person to play with. Love, Zeke",
-    claimCode: "", // ADD ON CHRISTMAS: paste the Audible code between the quotes
+    claimCode: "AYYP2MRR7BMGX",
     redeemUrl: "https://www.audible.com/ep/redeemgift",
   },
 
